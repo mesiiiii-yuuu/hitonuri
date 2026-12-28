@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ひとぬり 質感で選ぶコスメガイド</title>
+<meta name="claude:search" content="A Japanese beauty guide website called ひとぬり (HITONURI) that helps readers choose cosmetics by texture: gloss, matte, sheer and shimmer. It has full-bleed rose and red product pictures, four category pages, six how-to articles on lipstick, foundation, eyeshadow, skincare and gifts, and a finder that opens a shopping search by item, finish and budget. Also known as a cosmetics affiliate site or beauty magazine.">
+<meta name="description" content="リップ、ファンデーション、アイシャドウ、スキンケアを「質感」から選ぶコスメガイド。ツヤ・マット・シアー・ラメの違いと、予算に合う探し方を紹介します。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23a80f2c'/><path d='M10 6v20M22 6v20M10 16h12' fill='none' stroke='white' stroke-width='2.4'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Shippori+Mincho:wght@500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--ink:#2a0910;--soft:#6d4a51;--red:#a80f2c;--blush:#f8e4e5;--line:#e6cfd1;--g:clamp(20px,4vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.8 "Zen Kaku Gothic New","Hiragino Sans",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Shippori Mincho","Hiragino Mincho ProN",serif;font-weight:500;line-height:1.4;margin:0;word-break:auto-phrase;text-wrap:balance}
+h1 span,h2 span{display:inline-block}
+h2{font-size:clamp(26px,3.4vw,40px)}
+p{margin:0}img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+[hidden]{display:none!important}
+.more{display:inline-flex;align-items:center;min-height:44px;border-bottom:1px solid;font-weight:500;line-height:1.4;transition:opacity .15s}
+.more:hover{opacity:.65}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 32px;background:var(--red);color:#fff;font-weight:500;text-align:center;transition:background .15s}
+.btn:hover{background:#7f0a20}.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.btn.alt:hover{background:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.pr{background:var(--ink);color:#fff;font-size:13px;line-height:1.5;text-align:center;padding:7px 16px}
+header{position:sticky;top:0;z-index:5;background:#fff;height:64px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 calc(var(--g) - 8px)}
+header button,header .find{min-height:44px;padding:0 8px;display:inline-flex;align-items:center;gap:10px;font-size:15px;white-space:nowrap}
+header button{justify-self:start}
+header .find{justify-self:end}
+header svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.4}
+.logo{font:400 clamp(25px,3vw,32px)/1 Italiana,serif;letter-spacing:.12em;padding:12px 0 12px .12em}
+#menu{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#fff;color:var(--ink)}
+#menu[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);animation:in .25s ease-out}
+@keyframes in{from{opacity:0}}
+#menu>div{padding:10px var(--g) 40px;overflow-y:auto}
+#menu button{min-height:44px;margin-bottom:24px;font-size:15px}
+#menu nav a{display:block;font:500 clamp(25px,3vw,36px)/1.3 "Shippori Mincho",serif;padding:11px 0}
+#menu nav a:hover{color:var(--red)}
+#menu .sub{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+#menu .sub a{display:flex;align-items:center;min-height:44px;padding:0;font:400 15px/1.5 "Zen Kaku Gothic New",sans-serif}
+@media(max-width:760px){#menu[open]{grid-template-columns:1fr}#menu>img{display:none}}
+@media(max-width:380px){header .logo{font-size:21px}header button,header .find{gap:6px;font-size:14px}}
+</style>
+<p class="pr">当サイトは広告（アフィリエイト）を利用しています</p>
+<header>
+  <button id="open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M2 7h18M2 15h18"/></svg>メニュー</button>
+  <a class="logo" href="#home" aria-label="ひとぬり HITONURI トップへ">HITONURI</a>
+  <a class="find" href="#finder">探す<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="9.5" cy="9.5" r="6.5"/><path d="m14.5 14.5 5 5"/></svg></a>
+</header>
+<dialog id="menu" aria-label="メニュー">
+  <div>
+    <button id="close" type="button">閉じる</button>
+    <nav aria-label="メイン">
+      <a href="#lip">リップ</a><a href="#base">ベースメイク</a><a href="#eye">アイメイク</a><a href="#skin">スキンケア</a>
+      <div class="sub"><a href="#textures">質感から選ぶ</a><a href="#finder">条件から探す</a><a href="#a-gift">ギフトの選び方</a><a href="#about">このサイトについて</a></div>
+    </nav>
+  </div>
+  <img src="img/lip.jpg" alt="" width="900" height="1125" loading="lazy">
+</dialog>
+
+<main id="v-home" class="view">
+<style>
+.hero{position:relative;background:#d64f66;color:#fff;height:min(calc(100svh - 98px),860px);min-height:540px;overflow:hidden}
+.hero picture{position:absolute;inset:0}
+.hero div{position:absolute;left:var(--g);top:50%;transform:translateY(-54%);width:min(44%,560px)}
+.hero h1{font-size:clamp(36px,4.6vw,64px);line-height:1.3}
+.hero p{margin:20px 0 24px;max-width:26em;font-weight:500}
+.hero .btn{background:#fff;color:var(--ink)}.hero .btn:hover{background:var(--blush)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#9c1f39b8,#9c1f3900 58%)}
+.hero div{z-index:1}
+@media(max-width:760px){.hero{height:calc(100svh - 98px);max-height:760px;min-height:640px}.hero img{object-position:60% 100%}.hero div{top:28px;bottom:24px;transform:none;width:auto;right:var(--g);display:flex;flex-direction:column}.hero .btn{margin-top:auto}.hero h1{font-size:clamp(34px,10vw,44px)}.hero p{margin:12px 0 16px;font-size:15px;line-height:1.7}.hero::after{background:linear-gradient(#9c1f39cc,#9c1f3900 52%)}}
+</style>
+<section class="hero">
+  <picture><source media="(max-width:760px)" srcset="img/herop.jpg"><img src="img/hero.jpg" alt="赤とピンクの口紅が台座に並ぶイメージ" width="1800" height="1010" fetchpriority="high"></picture>
+  <div>
+    <h1 tabindex="-1"><span>色より先に、</span><span>質感で選ぶ。</span></h1>
+    <p>同じ赤でも、ツヤとマットでは別の顔。自分に合う一本を、質感からたどるコスメガイドです。</p>
+    <a class="btn" href="#textures">質感を見る</a>
+  </div>
+</section>
+
+<style>
+.tx{padding:clamp(56px,8vw,112px) 0 0}
+.tx .hd{padding:0 var(--g) 28px;display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between;align-items:end}
+.tabs{display:flex;gap:4px 28px;flex-wrap:wrap}
+.tabs button{min-height:44px;font-size:17px;border-bottom:2px solid transparent;color:var(--soft);transition:color .15s}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--red);font-weight:500}
+.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail article{flex:0 0 100%;scroll-snap-align:start;position:relative;height:clamp(500px,64vw,700px);overflow:hidden;color:#fff}
+.rail article>div{position:absolute;left:0;bottom:0;width:min(100%,540px);background:#fff;color:var(--ink);padding:32px var(--g) 28px}
+.rail h3{font-size:clamp(28px,3vw,38px);margin-bottom:8px}
+.rail dl{margin:16px 0 8px;display:grid;grid-template-columns:auto 1fr;gap:4px 20px;font-size:15px}
+.rail dt{color:var(--soft)}.rail dd{margin:0}
+@media(max-width:600px){.rail article{height:auto;display:grid;grid-template-rows:300px auto}.rail article>div{position:static;width:auto;padding-block:24px 0}.tabs{gap:4px 24px}}
+</style>
+<section class="tx" id="textures">
+  <div class="hd"><h2>質感から選ぶ</h2>
+    <div class="tabs" id="tabs"><button type="button" aria-pressed="true">ツヤ</button><button type="button" aria-pressed="false">マット</button><button type="button" aria-pressed="false">シアー</button><button type="button" aria-pressed="false">ラメ</button></div></div>
+  <div class="rail" id="rail" tabindex="0" role="region" aria-label="質感の一覧。左右キーで切り替え">
+    <article><img src="img/t_gloss.jpg" alt="深い赤のツヤのある液体の拡大" width="1400" height="875" loading="lazy"><div><h3>ツヤ</h3><p>光を反射して、唇や肌をふっくら見せます。乾燥が気になる日の味方。</p><dl><dt>向く日</dt><dd>写真を撮る日、乾燥する季節</dd><dt>弱点</dt><dd>コップやマスクに移りやすい</dd></dl><a class="more" href="#a-texture">ツヤのリップを知る</a></div></article>
+    <article><img src="img/t_matte.jpg" alt="くすんだローズのマットな塗り跡の拡大" width="1400" height="875" loading="lazy"><div><h3>マット</h3><p>反射を抑えて、色そのものを見せます。輪郭がはっきりして、大人っぽい印象に。</p><dl><dt>向く日</dt><dd>長時間の外出、食事のある日</dd><dt>弱点</dt><dd>乾燥や縦じわが目立ちやすい</dd></dl><a class="more" href="#a-texture">マットのリップを知る</a></div></article>
+    <article><img src="img/t_sheer.jpg" alt="透ける赤いジェルの拡大" width="1400" height="875" loading="lazy"><div><h3>シアー</h3><p>もとの唇や肌が透ける薄づき。派手に見える色でも、つけると意外になじみます。</p><dl><dt>向く日</dt><dd>学校、バイト、薄いメイクの日</dd><dt>弱点</dt><dd>もとの色に左右され、落ちるのも早め</dd></dl><a class="more" href="#a-first">最初の一本の選び方</a></div></article>
+    <article><img src="img/t_shimmer.jpg" alt="細かく光るローズゴールドのラメの拡大" width="1400" height="875" loading="lazy"><div><h3>ラメ</h3><p>粒が光を散らして、動くたびに表情が変わります。目元の一点に置くのが使いやすい入り口。</p><dl><dt>向く日</dt><dd>夜の予定、ライブ、イベント</dd><dt>弱点</dt><dd>粒が大きいほど、頬に落ちやすい</dd></dl><a class="more" href="#a-eye">4色パレットの使い方</a></div></article>
+  </div>
+</section>
+
+<style>
+.cats{padding:clamp(64px,9vw,128px) 0 0}
+.cats h2{padding:0 var(--g) 28px}
+.cats>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.cats a{position:relative;aspect-ratio:4/5;overflow:hidden;display:block}
+.cats img{transition:transform .4s ease-out}
+.cats a:hover img{transform:scale(1.03)}
+.cats b{position:absolute;left:0;right:0;bottom:0;padding:56px 20px 18px;color:#fff;font:500 clamp(19px,1.9vw,25px)/1.4 "Shippori Mincho",serif;background:linear-gradient(#2a091000,#2a0910b3)}
+@media(max-width:760px){.cats>div{grid-template-columns:1fr 1fr}}
+</style>
+<section class="cats"><h2>カテゴリー</h2><div>
+  <a href="#lip"><img src="img/lip.jpg" alt="" width="900" height="1125" loading="lazy"><b>リップ</b></a>
+  <a href="#base"><img src="img/base.jpg" alt="" width="900" height="1125" loading="lazy"><b>ベースメイク</b></a>
+  <a href="#eye"><img src="img/eye.jpg" alt="" width="900" height="1125" loading="lazy"><b>アイメイク</b></a>
+  <a href="#skin"><img src="img/skin.jpg" alt="" width="900" height="1125" loading="lazy"><b>スキンケア</b></a>
+</div></section>
+
+<style>
+.read{padding:clamp(64px,9vw,128px) var(--g);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px clamp(32px,6vw,96px);max-width:1360px;margin:auto}
+.read h2{grid-column:1/-1}
+.big img{aspect-ratio:4/5;height:auto}
+.big h3{font-size:clamp(23px,2.4vw,32px);margin:20px 0 8px}
+.list{align-self:stretch;display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.list a{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:20px;align-items:center;border-bottom:1px solid var(--line);padding:16px 0}
+.list img{aspect-ratio:1;height:auto}
+.list h3{font-size:clamp(18px,1.6vw,22px);margin-bottom:4px}
+.list p,.big p{font-size:15px;line-height:1.7;color:var(--soft)}
+.list a:hover h3,.big:hover h3{color:var(--red)}
+@media(max-width:760px){.read{grid-template-columns:1fr}.list a{grid-template-columns:minmax(0,1fr) 88px}}
+</style>
+<section class="read"><h2>読みもの</h2>
+  <a class="big" href="#a-texture"><img src="img/swatch.jpg" alt="ツヤ、マット、シアー、ラメの塗り跡を並べたイメージ" width="1000" height="1250" loading="lazy"><h3>リップの質感4タイプを、落ちにくさとツヤで比べる</h3><p>似合う色が見つからないのは、質感のせいかもしれません。</p></a>
+  <div class="list">
+    <a href="#a-first"><div><h3>はじめてのデパコスは、リップから</h3><p>予算の決め方と、カウンターでの頼み方</p></div><img src="img/lip.jpg" alt="" width="900" height="1125" loading="lazy"></a>
+    <a href="#a-cushion"><div><h3>クッションファンデの選び方</h3><p>仕上がり、色、SPFの順に絞る</p></div><img src="img/base.jpg" alt="" width="900" height="1125" loading="lazy"></a>
+    <a href="#a-eye"><div><h3>4色パレットは、この順で塗る</h3><p>どの色をどこに置くかの基本</p></div><img src="img/eye.jpg" alt="" width="900" height="1125" loading="lazy"></a>
+    <a href="#a-order"><div><h3>スキンケアの順番、朝と夜</h3><p>水っぽいものから、油分の多いものへ</p></div><img src="img/skin.jpg" alt="" width="900" height="1125" loading="lazy"></a>
+    <a href="#a-gift"><div><h3>コスメを贈るなら、色を選ばない</h3><p>好みを知らなくても外しにくい品</p></div><img src="img/t_shimmer.jpg" alt="" width="1400" height="875" loading="lazy"></a>
+  </div>
+</section>
+
+<style>
+.finder{background:var(--red);color:#fff;padding:clamp(56px,8vw,112px) var(--g)}
+.finder form{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px clamp(32px,6vw,96px)}
+.finder h2+p{margin-top:16px;max-width:24em}
+.finder fieldset{border:0;padding:0;margin:0 0 24px}
+.finder legend{padding:0;margin-bottom:10px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;font-size:16px;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid #ffffff99;transition:background .15s}
+.chips input:hover+span{background:#ffffff1f}
+.chips input:checked+span{background:#fff;color:var(--ink);border-color:#fff;font-weight:500}
+.chips input:focus-visible+span{outline:2px solid #fff;outline-offset:3px}
+.res{border-top:1px solid #ffffff80;padding-top:24px}
+.res output{display:block;font:500 clamp(21px,2.2vw,28px)/1.5 "Shippori Mincho",serif;margin-bottom:18px}
+.res .go{display:flex;flex-wrap:wrap;gap:12px}
+.finder .btn{background:#fff;color:var(--ink)}.finder .btn:hover{background:var(--blush)}
+.finder .btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 1px #fff}.finder .btn.alt:hover{background:#ffffff1f}
+.res small{display:block;font-size:13px;line-height:1.7;margin-top:14px}
+@media(max-width:760px){.finder form{grid-template-columns:1fr}.res .btn{width:100%}}
+</style>
+<section class="finder" id="finder"><form id="ff">
+  <div><h2><span>条件から</span><span>探す</span></h2><p>アイテム、仕上がり、予算を選ぶと、その条件で通販の検索結果を開けます。</p></div>
+  <div>
+    <fieldset><legend>アイテム</legend><div class="chips" id="fi"></div></fieldset>
+    <fieldset><legend>仕上がり</legend><div class="chips" id="ft"></div></fieldset>
+    <fieldset><legend>予算</legend><div class="chips" id="fp"></div></fieldset>
+    <div class="res"><output id="fo" aria-live="polite"></output><div class="go"><a class="btn" id="gr" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a class="btn alt" id="ga" target="_blank" rel="sponsored noopener">Amazonで見る</a></div><small>広告リンクを含みます。楽天市場は美容ジャンルの中から、予算も絞って表示します。価格と在庫はリンク先で確認してください。</small></div>
+  </div>
+</form></section>
+</main>
+
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(620px,76vh)}
+.top>div{padding:48px var(--g);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
+.top h1{font-size:clamp(32px,4.2vw,52px);line-height:1.3}
+.top img{max-height:720px}
+.top p{max-width:30em}
+.pts{max-width:1240px;margin:auto;padding:clamp(48px,7vw,96px) var(--g) 0}
+.pts h2{margin-bottom:24px}
+.pts dl{margin:0;border-top:1px solid var(--line)}
+.pts dl div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:4px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.pts dt{font:500 20px/1.6 "Shippori Mincho",serif}.pts dd{margin:0}
+.rel{max-width:1240px;margin:auto;padding:clamp(48px,7vw,96px) var(--g) clamp(64px,9vw,120px)}
+.rel h2{margin-bottom:24px}
+.rel .list a{grid-template-columns:minmax(0,1fr) 140px}
+@media(max-width:760px){.top{grid-template-columns:1fr;min-height:0}.top img{order:-1;aspect-ratio:1;max-height:56vh}.top>div{padding-block:32px 40px}.pts dl div{grid-template-columns:1fr}.rel .list a{grid-template-columns:minmax(0,1fr) 88px}}
+</style>
+<main id="v-lip" class="view" hidden>
+  <section class="top" style="background:#fbeaea"><div><h1 tabindex="-1">リップ</h1><p>顔の印象をいちばん手早く変えられるのがリップです。色で迷ったら、先に質感を決めると候補が一気に減ります。</p><a class="btn" href="#finder" data-item="リップ">リップを探す</a></div><img src="img/lip.jpg" alt="色の違う口紅が5本並ぶイメージ" width="900" height="1125"></section>
+  <section class="pts"><h2>選ぶ前に見る3点</h2><dl>
+    <div><dt>何時間もたせたいか</dt><dd>食事をはさむならティントかマット。すぐ塗り直せる日は、ツヤやシアーで十分です。</dd></div>
+    <div><dt>唇が荒れやすいか</dt><dd>荒れやすい人は、色持ちより保湿を優先。荒れているときは使用を休みます。</dd></div>
+    <div><dt>どこで塗り直すか</dt><dd>鏡なしで塗るなら薄づき。濃い色は、輪郭のはみ出しが目立ちます。</dd></div></dl></section>
+  <section class="rel"><h2>リップの読みもの</h2><div class="list"><a href="#a-texture"><div><h3>リップの質感4タイプを、落ちにくさとツヤで比べる</h3><p>ツヤ、マット、シアー、ティント</p></div><img src="img/t_gloss.jpg" alt="" loading="lazy" width="1400" height="875"></a><a href="#a-first"><div><h3>はじめてのデパコスは、リップから</h3><p>予算の決め方と、カウンターでの頼み方</p></div><img src="img/t_matte.jpg" alt="" loading="lazy" width="1400" height="875"></a></div></section>
+</main>
+<main id="v-base" class="view" hidden>
+  <section class="top" style="background:#f4e6dc"><div><h1 tabindex="-1">ベースメイク</h1><p>隠すほど厚くなり、厚いほどくずれます。隠したい場所だけコンシーラーに任せて、全体は薄く仕上げるのが基本です。</p><a class="btn" href="#finder" data-item="クッションファンデ">ファンデーションを探す</a></div><img src="img/base.jpg" alt="鏡つきのクッションファンデーションのイメージ" width="900" height="1125"></section>
+  <section class="pts"><h2>選ぶ前に見る3点</h2><dl>
+    <div><dt>くずれ方のタイプ</dt><dd>テカるなら下地で皮脂対策、粉をふくなら保湿。ファンデーションを替える前に下地を見直します。</dd></div>
+    <div><dt>首との色の差</dt><dd>手の甲ではなく、あごから首の境目で合わせます。できれば自然光で確認。</dd></div>
+    <div><dt>日中の過ごし方</dt><dd>外にいる時間が長い日は、ファンデーションとは別に日焼け止めを塗ります。</dd></div></dl></section>
+  <section class="rel"><h2>ベースメイクの読みもの</h2><div class="list"><a href="#a-cushion"><div><h3>クッションファンデの選び方</h3><p>仕上がり、色、SPFの順に絞る</p></div><img src="img/base.jpg" alt="" loading="lazy" width="900" height="1125"></a><a href="#a-order"><div><h3>スキンケアの順番、朝と夜</h3><p>メイク前の肌の整え方</p></div><img src="img/skin.jpg" alt="" loading="lazy" width="900" height="1125"></a></div></section>
+</main>
+<main id="v-eye" class="view" hidden>
+  <section class="top" style="background:#eee4ec"><div><h1 tabindex="-1">アイメイク</h1><p>パレットの全色を使う必要はありません。明るい色、中間色、締め色の役割が分かれば、どのパレットでも同じように使えます。</p><a class="btn" href="#finder" data-item="アイシャドウ">アイシャドウを探す</a></div><img src="img/eye.jpg" alt="4色のアイシャドウパレットのイメージ" width="900" height="1125"></section>
+  <section class="pts"><h2>選ぶ前に見る3点</h2><dl>
+    <div><dt>中間色が好きな色か</dt><dd>いちばん広く塗るのは中間色。ここが好みでないと、出番が減ります。</dd></div>
+    <div><dt>ラメの大きさ</dt><dd>学校やバイトにも使うなら細かいパール。大粒は一色だけ入っていれば十分です。</dd></div>
+    <div><dt>締め色の濃さ</dt><dd>黒に近い色は強く見えます。慣れないうちは、茶色や赤みのある色が扱いやすめ。</dd></div></dl></section>
+  <section class="rel"><h2>アイメイクの読みもの</h2><div class="list"><a href="#a-eye"><div><h3>4色パレットは、この順で塗る</h3><p>どの色をどこに置くかの基本</p></div><img src="img/eye.jpg" alt="" loading="lazy" width="900" height="1125"></a><a href="#a-gift"><div><h3>コスメを贈るなら、色を選ばない</h3><p>好みを知らなくても外しにくい品</p></div><img src="img/t_shimmer.jpg" alt="" loading="lazy" width="1400" height="875"></a></div></section>
+</main>
+<main id="v-skin" class="view" hidden>
+  <section class="top" style="background:#e6eef0"><div><h1 tabindex="-1">スキンケア</h1><p>品数を増やすより、洗う、うるおす、守るの3つを毎日続けるほうが先。足すのは、それが習慣になってからで間に合います。</p><a class="btn" href="#finder" data-item="美容液">美容液を探す</a></div><img src="img/skin.jpg" alt="スポイトつきの美容液とクリームのイメージ" width="900" height="1125"></section>
+  <section class="pts"><h2>選ぶ前に見る3点</h2><dl>
+    <div><dt>続けられる値段か</dt><dd>毎日使うものなので、1か月あたりの値段で比べます。まずはトライアルサイズから。</dd></div>
+    <div><dt>同時に替えない</dt><dd>新しいものは一度に一つ。合わなかったときに、原因が分かります。</dd></div>
+    <div><dt>肌に合うか</dt><dd>赤み、かゆみ、刺激が出たら使用をやめて、続く場合は皮膚科に相談してください。</dd></div></dl></section>
+  <section class="rel"><h2>スキンケアの読みもの</h2><div class="list"><a href="#a-order"><div><h3>スキンケアの順番、朝と夜</h3><p>水っぽいものから、油分の多いものへ</p></div><img src="img/skin.jpg" alt="" loading="lazy" width="900" height="1125"></a><a href="#a-gift"><div><h3>コスメを贈るなら、色を選ばない</h3><p>好みを知らなくても外しにくい品</p></div><img src="img/t_shimmer.jpg" alt="" loading="lazy" width="1400" height="875"></a></div></section>
+</main>
+
+<style>
+.art .cover{height:clamp(260px,42vw,560px)}
+.art .tx1{max-width:calc(700px + 2*var(--g));margin:auto;padding:clamp(32px,5vw,64px) var(--g) clamp(64px,9vw,120px)}
+.art h1{font-size:clamp(28px,3.6vw,44px)}
+.art .ad{font-size:13px;color:var(--soft);margin:12px 0 24px}
+.art .ans{background:var(--blush);padding:20px 24px;font-weight:500}
+.art h2{font-size:clamp(22px,2.4vw,28px);margin:56px 0 16px}
+.art p+p{margin-top:16px}
+.art ol,.art ul{margin:16px 0;padding-left:1.4em}.art li{margin:8px 0;padding-left:4px}.art li::marker{color:var(--red);font-weight:500}
+.shop{margin:32px 0;padding:24px 0;border-block:1px solid var(--ink)}
+.shop h3{font-size:21px;margin-bottom:6px}
+.shop .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.shop .btn{flex:1 1 200px}
+.cmp{margin:24px 0;display:grid;gap:20px}
+.cmp div{display:grid;grid-template-columns:6em 1fr;gap:4px 12px;align-items:center;font-size:15px}
+.cmp h3{grid-column:1/-1;font-size:19px}
+.cmp i{display:block;height:10px;background:var(--blush)}.cmp i::before{content:"";display:block;height:100%;width:calc(var(--v)*20%);background:var(--red)}
+.note{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.shop .btn{width:100%}}
+</style>
+<main id="v-a-texture" class="view art" hidden><img class="cover" src="img/t_gloss.jpg" alt="" width="1400" height="875"><div class="tx1">
+  <h1 tabindex="-1">リップの質感4タイプを、落ちにくさとツヤで比べる</h1><p class="ad">この記事には広告（PR）が含まれます</p>
+  <p class="ans">迷ったら、食事のある日はティント、乾燥する日はツヤ、きちんと見せたい日はマット、ふだん使いはシアー。</p>
+  <h2>4タイプの傾向</h2>
+  <div class="cmp" id="cmp"></div>
+  <p class="note">一般的な傾向を5段階で示した目安です。製品によって差があり、当サイトでの測定結果ではありません。</p>
+  <h2>同じ色でも印象が変わる理由</h2><p>ツヤのある表面は光を反射するので、明るい部分ができて立体的に見えます。マットは反射が少なく、色が均一に見えるぶん濃く感じます。店頭で「似合わない」と感じた赤も、シアーに替えるだけでなじむことがあります。</p>
+  <h2>落ちにくくする塗り方</h2><ol><li>リップクリームを塗り、数分おいてからティッシュで軽く押さえる</li><li>薄く一度塗って、ティッシュを軽くくわえる</li><li>もう一度、中央から外へ薄く重ねる</li></ol><p>厚く一度で塗るより、薄く二度のほうが移りにくくなります。</p>
+  <div class="shop" data-kw="リップ ツヤ"><h3>ツヤのリップを探す</h3><p>保湿タイプは「リップバーム 色付き」でも見つかります。</p></div>
+  <div class="shop" data-kw="リップ ティント"><h3>落ちにくいティントを探す</h3><p>唇に色が残るタイプ。乾燥しやすいので、保湿とセットで。</p></div>
+</div></main>
+<main id="v-a-first" class="view art" hidden><img class="cover" src="img/t_matte.jpg" alt="" width="1400" height="875"><div class="tx1">
+  <h1 tabindex="-1">はじめてのデパコスは、リップから</h1><p class="ad">この記事には広告（PR）が含まれます</p>
+  <p class="ans">一つで使えて、持ち歩けて、失敗しても手持ちに重ねられる。最初の一品はリップが向いています。</p>
+  <h2>予算は先に決める</h2><p>カウンターに行く前に、上限の金額と買う品数を決めておきます。「今日はリップを1本だけ見たいです」と最初に伝えれば、ほかの商品をすすめられても断りやすくなります。</p>
+  <h2>カウンターでの頼み方</h2><ol><li>「リップを探しています。予算は○円くらいです」と伝える</li><li>ふだんの服の色と、使う場面を話す</li><li>気になる色を2色まで試す。片側ずつ塗ると比べやすい</li><li>その場で決めず、外の光で見てから戻る</li></ol><p>試して買わずに帰っても問題ありません。「少し歩いて考えます」で十分です。</p>
+  <h2>プチプラで先に試す</h2><p>質感の好みが分からないうちは、手ごろな価格のもので「ツヤかマットか」を確かめておくと、高い一本で外しにくくなります。</p>
+  <div class="shop" data-kw="デパコス リップ"><h3>デパコスのリップを見てみる</h3><p>通販では、公式の販売店かどうかを確認してから購入してください。</p></div>
+</div></main>
+<main id="v-a-cushion" class="view art" hidden><img class="cover" src="img/base.jpg" alt="" width="900" height="1125" style="object-position:50% 42%"><div class="tx1">
+  <h1 tabindex="-1">クッションファンデの選び方</h1><p class="ad">この記事には広告（PR）が含まれます</p>
+  <p class="ans">仕上がり、色、SPFの順で絞ります。最初に見るのは口コミの点数ではなく、自分の肌がテカるか、乾くか。</p>
+  <h2>1. 仕上がりを決める</h2><ul><li>乾きやすい肌は、ツヤかうるおいタイプ</li><li>テカりやすい肌は、セミマットか皮脂に強いタイプ</li><li>頬は乾くのに額はテカるなら、ツヤを選んで額だけ粉を重ねる</li></ul>
+  <h2>2. 色を合わせる</h2><p>韓国のブランドでは「21」「23」のような番号がよく使われ、数字が大きいほど暗めになるのが一般的です。ただし番号はブランド間で統一されていません。迷ったら、首に近いほうを選ぶと浮きにくくなります。</p>
+  <h2>3. SPFは過信しない</h2><p>SPFは主に日焼けの原因になる紫外線B波、PAは紫外線A波を防ぐ力の目安です。クッションは薄くつけるので、表示どおりの効果を得るのは難しめ。下に日焼け止めを塗っておきます。</p>
+  <h2>くずれにくいつけ方</h2><ol><li>パフの半分にだけ少量とり、ふたの裏で量をならす</li><li>頬の内側から外へ、すべらせずに軽くたたく</li><li>目や口のまわりは、パフに残った分だけで仕上げる</li></ol>
+  <div class="shop" data-kw="クッションファンデ"><h3>クッションファンデを探す</h3><p>詰め替え用があるものは、2個目からの出費を抑えられます。</p></div>
+</div></main>
+<main id="v-a-eye" class="view art" hidden><img class="cover" src="img/eye.jpg" alt="" width="900" height="1125" style="object-position:50% 45%"><div class="tx1">
+  <h1 tabindex="-1">4色パレットは、この順で塗る</h1><p class="ad">この記事には広告（PR）が含まれます</p>
+  <p class="ans">明るい色を全体に、中間色を二重の幅より少し広く、締め色をまつげの際に、ラメを黒目の上に。この4手です。</p>
+  <h2>塗る順番</h2><ol><li>いちばん明るい色を、指かブラシでまぶた全体に薄く</li><li>中間色を、目を開けて少し見える高さまで。境目は何もついていないブラシでぼかす</li><li>締め色を、細いチップでまつげの際に。目尻側を少し長く</li><li>ラメを、指で黒目の上に軽く一度だけ押す</li></ol>
+  <h2>腫れて見えるとき</h2><p>明るいパールを広く塗りすぎているかもしれません。光る色は黒目の上だけに絞り、広い面は光らない色に替えるとすっきりします。</p>
+  <h2>粉が落ちるとき</h2><p>ブラシにとったあと、手の甲で一度はらってからのせます。ラメは、アイシャドウベースを薄く仕込むと残りやすくなります。目に入ったときはこすらず、水で洗い流してください。</p>
+  <div class="shop" data-kw="アイシャドウパレット 4色"><h3>4色パレットを探す</h3><p>中間色が好みかどうかを、最初に見てください。</p></div>
+</div></main>
+<main id="v-a-order" class="view art" hidden><img class="cover" src="img/skin.jpg" alt="" width="900" height="1125" style="object-position:50% 48%"><div class="tx1">
+  <h1 tabindex="-1">スキンケアの順番、朝と夜</h1><p class="ad">この記事には広告（PR）が含まれます</p>
+  <p class="ans">基本は、水っぽいものから油分の多いものへ。朝だけ、最後に日焼け止めを足します。</p>
+  <h2>朝</h2><ol><li>洗顔</li><li>化粧水</li><li>乳液かクリーム</li><li>日焼け止め</li></ol>
+  <h2>夜</h2><ol><li>クレンジング（メイクや、落としにくい日焼け止めを使った日）</li><li>洗顔</li><li>化粧水</li><li>美容液</li><li>乳液かクリーム</li></ol>
+  <p>美容液は、化粧水の前に使う製品もあります。順番が書いてあるときは、パッケージの説明を優先してください。</p>
+  <h2>減らすなら、どれか</h2><p>面倒な日は、洗顔、保湿が一つで済むもの、朝の日焼け止めの3つで十分に形になります。毎日続くことを優先しましょう。</p>
+  <h2>初めての製品を使う日</h2><p>腕の内側などの目立たない場所で試してから顔へ。赤みやかゆみが出たら使用をやめ、続くときは皮膚科に相談してください。</p>
+  <div class="shop" data-kw="スキンケア トライアルセット"><h3>トライアルセットを探す</h3><p>定期購入が条件になっていないか、申し込む前に確認してください。</p></div>
+</div></main>
+<main id="v-a-gift" class="view art" hidden><img class="cover" src="img/t_shimmer.jpg" alt="" width="1400" height="875"><div class="tx1">
+  <h1 tabindex="-1">コスメを贈るなら、色を選ばない</h1><p class="ad">この記事には広告（PR）が含まれます</p>
+  <p class="ans">好みや肌質を知らない相手には、ハンドクリームか無色のリップバーム。色ものを贈るのは、ふだん使う色を知っているときだけ。</p>
+  <h2>外しにくい順</h2><ol><li>ハンドクリーム：肌の色を選ばず、いくつあっても使える</li><li>無色のリップバーム：小さくて渡しやすい</li><li>ミラーやポーチ：肌に触れないので、肌が弱い人にも</li><li>色つきリップ：いつもの色が分かるなら。薄づきのシアーが無難</li></ol>
+  <h2>避けたいもの</h2><p>ファンデーションは色合わせが必要です。美容液やパックは肌に合わないことがあり、「肌を気にしていると思われた」と受け取られる場合も。香りの強いものは、好みを聞いてからにします。</p>
+  <h2>渡す前に見ること</h2><ul><li>ラッピングと紙袋がつくか</li><li>値段の分かる紙が入っていないか</li><li>渡す日までに届くか</li></ul>
+  <div class="shop" data-kw="ハンドクリーム ギフト"><h3>ギフト用ハンドクリームを探す</h3><p>香りは、せっけん系や柑橘系が好みの分かれにくい候補です。</p></div>
+</div></main>
+<main id="v-about" class="view art" hidden><div class="tx1">
+  <h1 tabindex="-1">このサイトについて</h1><p style="margin-top:20px">ひとぬり（HITONURI）は、コスメを質感から選ぶためのガイドです。名前は、ひと塗りで顔の印象が変わることからつけました。</p>
+  <h2>広告について</h2><p>当サイトは広告（アフィリエイト）を利用しています。リンク先で商品が購入されると、当サイトが報酬を受け取ることがあります。購入する人の支払額が、それによって増えることはありません。</p>
+  <h2>記事の書き方</h2><p>実際に試していない商品を、試したようには書きません。数値や比較が目安のときは、そのことを明記します。</p>
+  <h2>体の悩みについて</h2><p>記事は一般的な情報で、診断や治療の代わりにはなりません。肌の症状が続くときは、医療機関に相談してください。</p>
+  <h2>画像について</h2><p>掲載している商品のような画像は、サイト用に作ったCGです。実在の商品ではありません。</p>
+  <h2>プライバシー</h2><p>このサイト自体は、名前やメールアドレスを集めていません。どのページが見られたかを知るために、Cloudflare Web Analyticsでアクセス数を計測しています。Cookieは使わない方式です。</p><p>広告のリンク先では、成果の計測のためにCookieなどが使われることがあります。</p>
+</div></main>
+
+<style>
+footer{background:var(--ink);color:#fff;padding:56px var(--g) 40px}
+footer>div{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,5fr) repeat(2,minmax(0,3fr));gap:32px}
+footer .logo{display:block;font-size:36px;padding-top:0}
+footer p{font-size:14px;max-width:26em}
+footer nav a{display:flex;align-items:center;min-height:44px;font-size:15px}footer nav a:hover{text-decoration:underline;text-underline-offset:4px}
+footer :focus-visible{outline-color:#fff}
+@media(max-width:760px){footer>div{grid-template-columns:1fr 1fr}footer>div>div{grid-column:1/-1}}
+</style>
+<footer><div>
+  <div><a class="logo" href="#home">HITONURI</a><p>ひとぬり。質感で選ぶコスメガイド。写真はすべてイメージです。</p></div>
+  <nav aria-label="カテゴリー"><a href="#lip">リップ</a><a href="#base">ベースメイク</a><a href="#eye">アイメイク</a><a href="#skin">スキンケア</a></nav>
+  <nav aria-label="サイト情報"><a href="#finder">条件から探す</a><a href="#a-gift">ギフトの選び方</a><a href="#about">広告について</a><a href="#about">プライバシー</a></nav>
+</div></footer>
+
+<script>
+{
+// ▼ 広告の設定：提携後にIDを入れると、全部の購入リンクが広告リンクに変わります
+const AFF={rakutenId:'',amazonTag:''};
+
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)];
+const rakuten=(kw,min,max)=>{
+  const q=[min&&'min='+min,max&&'max='+max].filter(Boolean).join('&');
+  const u='https://search.rakuten.co.jp/search/mall/'+encodeURIComponent(kw)+'/100939/'+(q?'?'+q:'');
+  return AFF.rakutenId?'https://hb.afl.rakuten.co.jp/hgc/'+AFF.rakutenId+'/?pc='+encodeURIComponent(u):u;
+};
+const amazon=kw=>'https://www.amazon.co.jp/s?k='+encodeURIComponent(kw)+(AFF.amazonTag?'&tag='+AFF.amazonTag:'');
+
+all('.shop').forEach(s=>{
+  const k=s.dataset.kw;
+  s.insertAdjacentHTML('beforeend',`<div class="go"><a class="btn" target="_blank" rel="sponsored noopener" href="${rakuten(k)}">楽天市場で見る</a><a class="btn alt" target="_blank" rel="sponsored noopener" href="${amazon(k)}">Amazonで見る</a></div>`);
+});
+
+$('cmp').innerHTML=[['ツヤ',5,2,4],['マット',1,4,2],['シアー',3,1,4],['ティント',3,5,2]].map(([n,...v])=>
+  `<div><h3>${n}</h3>${['ツヤ感','落ちにくさ','うるおい'].map((l,i)=>`<span>${l}</span><i style="--v:${v[i]}" role="img" aria-label="5段階で${v[i]}"></i>`).join('')}</div>`).join('');
+
+// 条件から探す
+const ITEMS={'リップ':['ツヤ','マット','シアー','ティント'],'クッションファンデ':['ツヤ','セミマット','カバー力'],'アイシャドウ':['マット','パール','ラメ'],'美容液':['保湿','ハリ','トライアル']};
+const PRICE=[['1,500円まで',0,1500],['1,500〜4,000円',1500,4000],['4,000〜8,000円',4000,8000],['決めない',0,0]];
+const f={i:'リップ',t:'ツヤ',p:1};
+const chips=(id,arr,sel)=>$(id).innerHTML=arr.map((x,n)=>`<label><input type="radio" id="${id}${n}" name="${id}" value="${x}"${x===sel?' checked':''}><span>${x}</span></label>`).join('');
+const show=()=>{
+  const [l,a,b]=PRICE[f.p],kw=f.i+' '+f.t;
+  $('fo').textContent=`${f.t}の${f.i}${b?'を、'+l+'で':'を、予算を決めずに'}`;
+  $('gr').href=rakuten(kw,a,b);$('ga').href=amazon(kw);
+};
+const setItem=i=>{f.i=i;f.t=ITEMS[i][0];chips('fi',Object.keys(ITEMS),i);chips('ft',ITEMS[i],f.t);show()};
+chips('fp',PRICE.map(x=>x[0]),PRICE[f.p][0]);setItem('リップ');
+$('ff').addEventListener('change',e=>{
+  const {name,value}=e.target;
+  if(name==='fi'){f.i=value;f.t=ITEMS[value][0];chips('ft',ITEMS[value],f.t)}
+  if(name==='ft')f.t=value;
+  if(name==='fp')f.p=PRICE.findIndex(x=>x[0]===value);
+  show();
+});
+$('ff').addEventListener('submit',e=>e.preventDefault());
+all('[data-item]').forEach(a=>a.addEventListener('click',()=>setItem(a.dataset.item)));
+
+// 質感の横スクロール
+const rail=$('rail'),tabs=all('button',$('tabs')),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cur=()=>Math.round(rail.scrollLeft/rail.clientWidth)||0;
+const to=n=>rail.scrollTo({left:Math.max(0,Math.min(3,n))*rail.clientWidth,behavior:calm?'auto':'smooth'});
+tabs.forEach((b,n)=>b.addEventListener('click',()=>to(n)));
+rail.addEventListener('scroll',()=>{const n=cur();tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))},{passive:true});
+rail.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();to(cur()+d)}});
+
+// ページの切り替え
+const menu=$('menu'),base=document.title;
+$('open').addEventListener('click',()=>menu.showModal());
+$('close').addEventListener('click',()=>menu.close());
+let first=true;
+const route=()=>{
+  if(menu.open)menu.close();
+  const h=location.hash.slice(1),sec=h==='textures'||h==='finder',v=!sec&&$('v-'+h)||$('v-home');
+  all('.view').forEach(m=>m.hidden=m!==v);
+  const t=v.querySelector('h1').textContent;
+  document.title=v.id==='v-home'?base:t+' | ひとぬり';
+  if(sec)$(h).scrollIntoView();
+  else if(!first||h){scrollTo(0,0);if(!first)v.querySelector('h1').focus({preventScroll:true})}
+  first=false;
+};
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route()}});
+route();
+}
+</script>
+<style>h1:focus{outline:none}</style>
+</body>
+</html>
